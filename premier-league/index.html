@@ -154,59 +154,14 @@
     </div>
   </header>
 
-  <section class="body">
+  <!-- Kicks-off date + register-interest form — moved directly below the hero
+       so the launch date and CTA hit before anyone scrolls. Was previously
+       buried below the feature grid and coming-soon teaser. -->
+  <section class="body" style="padding-top: 2.5rem; padding-bottom: 1.5rem;">
     <div class="container">
-      <div class="feature-grid">
-        <div class="feature">
-          <span class="ic" aria-hidden="true">⚽</span>
-          <div><h3>Predict every gameweek</h3><p>Call the scorelines across the full Premier League season and rack up points as results land.</p></div>
-        </div>
-        <div class="feature">
-          <span class="ic" aria-hidden="true">👥</span>
-          <div><h3>Private mini-leagues</h3><p>Set up a league for your mates, office or family and battle it out on your own table.</p></div>
-        </div>
-        <div class="feature">
-          <span class="ic" aria-hidden="true">📊</span>
-          <div><h3>Live leaderboard</h3><p>Scores update automatically through the season — track the race for the title.</p></div>
-        </div>
-        <div class="feature">
-          <span class="ic" aria-hidden="true">🎁</span>
-          <div><h3>Free to play</h3><p>No entry fees to play. Just bragging rights — and the odd prize.</p></div>
-        </div>
-      </div>
-
-      <!-- Teaser: new game modes we're exploring, to build interest pre-launch. -->
-      <div class="more-modes">
-        <h2>More ways to play — in the works</h2>
-        <p class="modes-sub">Beyond the classic gameweek predictor, we're building out new modes for the season. Tell us which you'd play (there's a box on the form below).</p>
-        <div class="feature-grid">
-          <div class="feature">
-            <span class="ic" aria-hidden="true">⚔️</span>
-            <div><h3>Head-to-Head leagues <span class="soon">Coming soon</span></h3><p>Go one-on-one against a mate each gameweek — win, draw or lose on points, football-style.</p></div>
-          </div>
-          <div class="feature">
-            <span class="ic" aria-hidden="true">🎯</span>
-            <div><h3>Last Man Standing <span class="soon">Coming soon</span></h3><p>Pick one team to win each week. Survive as long as you can — the last one standing takes it.</p></div>
-          </div>
-          <div class="feature">
-            <span class="ic" aria-hidden="true">🃏</span>
-            <div><h3>Cups &amp; weekly jackpots <span class="soon">Coming soon</span></h3><p>Knockout cups and jackpot gameweeks running alongside the main league.</p></div>
-          </div>
-          <div class="feature">
-            <span class="ic" aria-hidden="true">💡</span>
-            <div><h3>Got a format in mind?</h3><p>Tell us the game you'd love to play — we're shaping this with you.</p></div>
-          </div>
-        </div>
-      </div>
-
       <div class="when">
-        <div class="dates">Kicks off August 2026</div>
-        <div class="sub">Predictions open early August · first fixtures 21–23 August. Register your interest and we'll let you know the moment it's live.</div>
-      </div>
-
-      <div class="heads-up">
-        <span class="hu-badge">18+</span>
-        <p><strong>Before you sign up —</strong> the Premier League edition keeps the same idea (free to play, prize pots up for grabs), but will also include betting odds and partner offers alongside the game, so it's strictly for over-18s. Registering just adds you to the launch list — there's nothing to opt into yet.</p>
+        <div class="dates">Kicks off 21 August 2026</div>
+        <div class="sub">Predictions open the week of 18 August · first fixtures Friday 21 August. Register your interest and we'll email you the moment it's live.</div>
       </div>
 
       <div class="register-box">
@@ -223,19 +178,54 @@
               <input type="email" id="email" name="email" required placeholder="you@example.com" autocomplete="email" />
             </div>
             <div class="field">
-              <label for="modes">Which new modes would you play? <span style="font-weight:400;opacity:0.5">(optional)</span></label>
-              <textarea id="modes" name="modes" placeholder="e.g. Head-to-Head vs my mate, Last Man Standing, a work cup…"></textarea>
+              <label for="modes">Which mode are you most keen on? <span style="font-weight:400;opacity:0.5">(optional)</span></label>
+              <textarea id="modes" name="modes" placeholder="e.g. Classic mini-league with mates, Head-to-Head vs my brother, Last Man Standing…"></textarea>
             </div>
             <input type="hidden" name="_subject" value="PL 2026/27 Predictor — new interest registration" />
             <input type="text" name="_gotcha" style="display:none" />
             <button type="submit" class="btn btn-primary btn-submit">Count me in →</button>
-            <p class="privacy" style="margin-top:0.75rem">Your email is used only to notify you when the predictor opens. By registering you confirm you're 18 or over. <a href="https://wc.predictorsleague.co.uk/privacy" style="color:oklch(0.72 0.17 300);text-decoration:underline;text-underline-offset:2px">Privacy policy</a>.</p>
+            <p class="privacy" style="margin-top:0.75rem">Your email is used only to notify you when the predictor opens. By registering you confirm you're 18 or over. <a href="https://pl.predictorsleague.co.uk/privacy" style="color:oklch(0.72 0.17 300);text-decoration:underline;text-underline-offset:2px">Privacy policy</a>.</p>
           </form>
         </div>
         <div id="reg-success" class="success-msg" style="display:none">
           <div class="tick">✅</div>
           <h3>You're on the list!</h3>
           <p>We'll email you as soon as the Premier League 2026/27 Predictor opens. See you in August.</p>
+        </div>
+      </div>
+
+      <div class="heads-up">
+        <span class="hu-badge">18+</span>
+        <p><strong>Before you sign up —</strong> the Premier League edition keeps the same idea (free to play, prize pots up for grabs), but will also include betting odds and partner offers alongside the game, so it's strictly for over-18s. Registering just adds you to the launch list — there's nothing to opt into yet.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="body" style="padding-top: 1.5rem;">
+    <div class="container">
+      <!-- Three ways to play — H2H and LMS are LIVE at launch, not "coming
+           soon" like the previous version implied. Classic is the always-free
+           main game; H2H + LMS sit alongside as opt-in sub-games. -->
+      <div class="more-modes" style="margin-top: 0;">
+        <h2>Three ways to play</h2>
+        <p class="modes-sub">The classic gameweek predictor sits at the heart of it. Two new sub-games sit alongside — opt in when you want.</p>
+        <div class="feature-grid">
+          <div class="feature">
+            <span class="ic" aria-hidden="true">⚽</span>
+            <div><h3>Classic predictor</h3><p>Call the scorelines across every Premier League gameweek. Season-long bonuses, a jackpot pick to double your points, and private mini-leagues with mates. Always free.</p></div>
+          </div>
+          <div class="feature">
+            <span class="ic" aria-hidden="true">⚔️</span>
+            <div><h3>Head-to-Head leagues</h3><p>Go one-on-one against a mate each gameweek — win, draw or lose on points, football-league style. 3-1-0 scoring, home &amp; away fixtures across the season.</p></div>
+          </div>
+          <div class="feature">
+            <span class="ic" aria-hidden="true">🎯</span>
+            <div><h3>Last Man Standing</h3><p>Pick one team to win each week — but you can only use each team once. Survive as long as you can. Last one standing takes the pot.</p></div>
+          </div>
+          <div class="feature">
+            <span class="ic" aria-hidden="true">🏆</span>
+            <div><h3>Master mini-league <span class="soon">Coming soon</span></h3><p>Every mini-league on the site ranked against every other, on average points per week. Shared wins for you and your mates — weekly prize pot for the mini-league that tops the table.</p></div>
+          </div>
         </div>
       </div>
 
