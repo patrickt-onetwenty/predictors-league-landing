@@ -1,4 +1,45 @@
+# predictorsleague.co.uk — the umbrella site for the Predictors League games.
+# Everything here is public marketing copy, so everything is crawlable.
+
 User-agent: *
 Allow: /
 
+# AI crawlers and answer engines are welcome, deliberately and by name.
+# "User-agent: *" above already allows them; these lines exist so there is no
+# doubt, since a few operators look for their own token before their default.
+# See /llms.txt for a plain-text summary of the games written for them.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+# This site's own sitemap, then the games that live on their own hosts.
+# Cross-host sitemaps are honoured because every host below sits under the
+# predictorsleague.co.uk property, verified in Search Console by DNS record.
+# wc.predictorsleague.co.uk is deliberately absent: its sitemap route is
+# broken (it answers with the app's HTML), so listing it would only feed
+# Search Console an error. Add it back once that is fixed.
 Sitemap: https://predictorsleague.co.uk/sitemap.xml
+Sitemap: https://pl.predictorsleague.co.uk/sitemap.xml

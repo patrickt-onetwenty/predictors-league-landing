@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page not found — Predictors League</title>
+  <meta name="description" content="That page isn't here. The Predictors League games are all free to play: Premier League scores, horse racing and rugby." />
+
+  <!-- A 404 must never be indexed. Cloudflare Pages serves this file with a
+       real 404 status for any unmatched path; before it existed every unknown
+       URL answered 200 with the home page, which reads to a search engine as
+       a site full of duplicate pages. -->
+  <meta name="robots" content="noindex, follow" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700;900&family=Barlow:wght@400;500&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #1a1a2e;
+      color: #e8e8f0;
+      font-family: 'Barlow', system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    .wrap {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 4rem 1.5rem 3rem;
+      background: linear-gradient(160deg, oklch(0.30 0.22 295) 0%, oklch(0.22 0.18 295) 100%);
+    }
+    .code {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: clamp(4rem, 14vw, 7rem);
+      line-height: 0.9;
+      letter-spacing: -0.02em;
+      color: oklch(0.72 0.17 300);
+    }
+    h1 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: clamp(1.5rem, 4vw, 2.25rem);
+      margin: 0.75rem 0 0.5rem;
+      text-wrap: balance;
+    }
+    .wrap p {
+      color: rgba(232, 232, 240, 0.75);
+      max-width: 32rem;
+      font-size: 1rem;
+    }
+
+    .games {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1rem;
+      max-width: 760px;
+      width: 100%;
+      margin: 2.5rem auto 0;
+      text-align: left;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 1.25rem;
+      transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
+    }
+    .card:hover, .card:focus-visible {
+      border-color: oklch(0.72 0.17 300 / 0.5);
+      background: rgba(255, 255, 255, 0.05);
+      transform: translateY(-2px);
+    }
+    .card .icon { font-size: 1.5rem; line-height: 1; }
+    .card .name {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      margin: 0.5rem 0 0.15rem;
+    }
+    .card .what {
+      font-size: 0.85rem;
+      color: rgba(232, 232, 240, 0.55);
+    }
+
+    .home {
+      display: inline-block;
+      margin-top: 2.5rem;
+      font-size: 0.9rem;
+      color: oklch(0.78 0.15 300);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    footer { padding: 2rem 1.5rem; text-align: center; }
+    footer p { font-size: 0.75rem; color: rgba(232, 232, 240, 0.3); }
+
+    :focus-visible { outline: 2px solid oklch(0.78 0.15 300); outline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) {
+      .card { transition: none; }
+      .card:hover, .card:focus-visible { transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="code">404</div>
+    <h1>That page isn't here</h1>
+    <p>It may have moved, or the link may have a typo in it. The games are all still where you left them.</p>
+
+    <div class="games">
+      <a class="card" href="https://pl.predictorsleague.co.uk/">
+        <div class="icon">&#9917;</div>
+        <div class="name">PL Predictor</div>
+        <div class="what">Premier League scores, every gameweek</div>
+      </a>
+      <a class="card" href="https://patsnaps.co.uk/">
+        <div class="icon">&#127943;</div>
+        <div class="name">Pat's NAPs</div>
+        <div class="what">Horse racing, festival by festival</div>
+      </a>
+      <a class="card" href="https://scrumsagepredictor.com/">
+        <div class="icon">&#127945;</div>
+        <div class="name">ScrumSage</div>
+        <div class="what">Rugby union predictions</div>
+      </a>
+    </div>
+
+    <a class="home" href="/">Back to Predictors League</a>
+  </main>
+
+  <footer>
+    <p>Free to play &middot; No entry fees &middot; 18+ &middot; UK and Ireland</p>
+  </footer>
+</body>
+</html>

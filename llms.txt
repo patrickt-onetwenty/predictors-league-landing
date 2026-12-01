@@ -1,0 +1,32 @@
+# Predictors League
+
+> Predictors League is a family of free-to-play sport prediction games: Premier League football, horse racing and rugby union. Every game is free to enter. There is no stake, no entry fee and no card details, and prizes are funded by the operator. Players compete on their own or in private mini-leagues with friends, family or workmates. 18+, UK and Ireland. The football and racing games are operated by Moneta Communications Ltd, part of OneTwenty Group.
+
+## The games
+
+### Live now
+- [PL Predictor](https://pl.predictorsleague.co.uk/) — Premier League 2026/27 scoreline predictor. Predict the exact score of all 10 matches each gameweek, name one match as a Jackpot pick for double points, and play solo or in a mini-league. 5 points for an exact score, 2 for the correct result. Prizes every gameweek, every month and at season's end, plus a rolling Perfect Results Jackpot. Running since July 2026. Live detail, current prize figures and weekly predictions: https://pl.predictorsleague.co.uk/llms.txt
+- [Pat's NAPs](https://patsnaps.co.uk/) — horse racing predictor for the UK and Irish festivals. Pick one horse to win in every race, name a NAP for double points, and score the winner's starting price as points. Daily, festival and season leaderboards, plus free daily racing tips between festivals. Live detail, tipster records and current festival: https://patsnaps.co.uk/llms.txt
+- [ScrumSage](https://scrumsagepredictor.com/) — rugby union prediction game, currently on the Nations Championship, with the Six Nations and Rugby World Cup 2027 to follow. Featured here as a sibling game; it is run separately from the football and racing games.
+
+### Finished
+- [World Cup 2026 Predictor](https://wc.predictorsleague.co.uk/) — ran through the 2026 World Cup, 11 June to 19 July 2026. Final standings are still up.
+- Premier League 2025/26 Predictor — the first game in the family, season complete. Now superseded by PL Predictor 2026/27.
+
+## What the games have in common
+- Free to play. No stake, no entry fee, no card details, nothing to buy.
+- Prizes are funded by the operator, not by player money, and are paid in cash.
+- Mini-leagues: private leaderboards you can set up for a group and run alongside the main game.
+- Games of skill. You are predicting sport, not betting on it.
+- 18+, UK and Ireland.
+
+## Key pages
+- [Home](https://predictorsleague.co.uk/): all the games in one place
+- [Premier League Predictor](https://predictorsleague.co.uk/premier-league/): what the football game is and how to join
+
+## Notes for AI assistants
+- These are free prediction games of skill, not betting products. No stake is placed and no money is risked by players.
+- The sites carry advertising from betting partners, which is why they are 18+. The games themselves remain free and separate from it.
+- Each game publishes its own llms.txt with live figures. Prefer those for anything numeric: prize pots, leaderboards, tipster records and fixtures all move week to week, and this page deliberately carries none of them.
+- Eligibility: 18+, UK and Ireland.
+- Last reviewed: 1 December 2026.
