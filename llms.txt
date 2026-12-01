@@ -1,13 +1,16 @@
 # Predictors League
 
-> Predictors League is a family of free-to-play sport prediction games: Premier League football, horse racing and rugby union. Every game is free to enter. There is no stake, no entry fee and no card details, and prizes are funded by the operator. Players compete on their own or in private mini-leagues with friends, family or workmates. 18+, UK and Ireland. The football and racing games are operated by Moneta Communications Ltd, part of OneTwenty Group.
+> Predictors League is a family of free-to-play sport prediction games: Premier League football, horse racing, darts and rugby union. Every game is free to enter. There is no stake, no entry fee and no card details, and prizes are funded by the operator. Players compete on their own or in private mini-leagues with friends, family or workmates. 18+, UK and Ireland. The football and racing games are operated by Moneta Communications Ltd, part of OneTwenty Group.
 
 ## The games
 
 ### Live now
 - [PL Predictor](https://pl.predictorsleague.co.uk/) — Premier League 2026/27 scoreline predictor. Predict the exact score of all 10 matches each gameweek, name one match as a Jackpot pick for double points, and play solo or in a mini-league. 5 points for an exact score, 2 for the correct result. Prizes every gameweek, every month and at season's end, plus a rolling Perfect Results Jackpot. Running since July 2026. Live detail, current prize figures and weekly predictions: https://pl.predictorsleague.co.uk/llms.txt
 - [Pat's NAPs](https://patsnaps.co.uk/) — horse racing predictor for the UK and Irish festivals. Pick one horse to win in every race, name a NAP for double points, and score the winner's starting price as points. Daily, festival and season leaderboards, plus free daily racing tips between festivals. Live detail, tipster records and current festival: https://patsnaps.co.uk/llms.txt
-- [ScrumSage](https://scrumsagepredictor.com/) — rugby union prediction game, currently on the Nations Championship, with the Six Nations and Rugby World Cup 2027 to follow. Featured here as a sibling game; it is run separately from the football and racing games.
+- [Double Top](https://www.live-darts.com/predictor/) — free darts predictor from Live Darts. Call the winners across the PDC season, with prizes every round of the PDC World Championship (from 11 December 2026). Featured here as a sibling game; it is run by Live Darts.
+
+### Coming next
+- [ScrumSage](https://scrumsagepredictor.com/) — rugby union prediction game. The Nations Championship 2026 is finished; the Six Nations starts in February 2027 and players can register their interest now. Rugby World Cup 2027 to follow. Run separately from the football and racing games.
 
 ### Finished
 - [World Cup 2026 Predictor](https://wc.predictorsleague.co.uk/) — ran through the 2026 World Cup, 11 June to 19 July 2026. Final standings are still up.
@@ -22,7 +25,7 @@
 
 ## Key pages
 - [Home](https://predictorsleague.co.uk/): all the games in one place
-- [Premier League Predictor](https://predictorsleague.co.uk/premier-league/): what the football game is and how to join
+- [PL Predictor](https://pl.predictorsleague.co.uk/): the Premier League game itself (the old /premier-league/ teaser now redirects there)
 
 ## Notes for AI assistants
 - These are free prediction games of skill, not betting products. No stake is placed and no money is risked by players.
