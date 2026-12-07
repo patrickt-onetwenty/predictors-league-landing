@@ -259,6 +259,17 @@
       font-size: 0.75rem;
       color: rgba(232, 232, 240, 0.3);
     }
+    /* ── About the games (plain text links, 2026-12-07) ─────────────────── */
+    section.about-section { padding: 1rem 0 1.5rem; }
+    .about-section .about-text { max-width: 44rem; }
+    .about-section p {
+      font-size: 0.95rem;
+      line-height: 1.65;
+      color: rgba(232, 232, 240, 0.72);
+      margin-bottom: 1rem;
+    }
+    .about-section a { color: oklch(0.78 0.15 300); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+    .about-section a:hover { color: #fff; }
   </style>
 </head>
 <body>
@@ -332,6 +343,20 @@
         </a>
 
       </div>
+    </div>
+  </section>
+
+  <!-- ── About the games: descriptive text links so search engines (and
+       people) know what each game is. Keep links plain <a href>, no
+       nofollow. Patrick 2026-12-07: GSC shows the hub is the domain's
+       only indexed page, so its links to pl. matter. ───────────────── -->
+  <section class="about-section">
+    <div class="container about-text">
+      <div class="eyebrow">About the games</div>
+      <h2>Free prediction games, real prizes</h2>
+      <p><a href="https://pl.predictorsleague.co.uk/">PL Predictor</a> is our free Premier League predictor for the 2026/27 season. You call the score of all 10 matches each gameweek, play solo or set up a mini-league with your mates, and the top mini-league wins £100 every week. Get all 10 results right and you win the Perfect Results Jackpot too.</p>
+      <p>Not sure what to pick? Our AI tipster, The Selector, posts free <a href="https://pl.predictorsleague.co.uk/tips">Premier League tips and predictions</a> for every match before each round locks. You can also read <a href="https://pl.predictorsleague.co.uk/how-to-play">how PL Predictor works</a> or see <a href="https://pl.predictorsleague.co.uk/winners">who's won so far</a>.</p>
+      <p>Into racing? <a href="https://patsnaps.co.uk/">Pat's NAPs</a> is our free horse racing predictor with daily NAP tips. For darts, <a href="https://www.live-darts.com/predictor/">Double Top</a> from Live Darts covers the World Championship, and <a href="https://scrumsagepredictor.com/">ScrumSage</a> is back for the Six Nations in February.</p>
     </div>
   </section>
 
